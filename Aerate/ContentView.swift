@@ -115,7 +115,7 @@ struct ContentView: View {
                         title: "CO2",
                         icon: "carbon.dioxide.cloud",
                         value: data.co2,
-                        units: " ppb",
+                        units: " ppm",
                         minValue: 0,
                         maxValue: 1500
                     )

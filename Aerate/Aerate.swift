@@ -18,7 +18,7 @@ struct WaveData {
     var radonLongTermAverage: Float = 0  // bq/m3
     var temperature: Float = 0  // celcius
     var pressure: Float = 0  // mbar
-    var co2: Float = 0  // ppb
+    var co2: Float = 0  // ppm
     var voc: Float = 0  // ppb
 
     var radon1DayAverageInPCiL: Float { radon1DayAverage * 0.027 }
